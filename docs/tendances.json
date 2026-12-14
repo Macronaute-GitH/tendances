@@ -1,677 +1,702 @@
 {
  "version": 1,
- "date": "2026-11-14",
- "mois": 11,
+ "date": "2026-12-14",
+ "mois": 12,
  "recettes": [
   {
-   "titre": "Pâte de coings",
-   "url": "https://cuisine.journaldesfemmes.fr/recette/305270-pate-de-coings",
+   "titre": "Endives braisées à la poêle",
+   "url": "https://cuisine.journaldesfemmes.fr/recette/310510-endives-braisees",
    "site": "Journal des Femmes Cuisine",
    "blog": false,
-   "note": 4.4,
-   "avis": 405,
-   "minutes": 10,
-   "categorie": "Tartinade sucrée originale",
+   "note": 4.2,
+   "avis": 162,
+   "minutes": 5,
+   "categorie": "Légume braisé",
    "saison": [
-    "Coing"
+    "Endive"
    ],
-   "image": "https://img-3.journaldesfemmes.fr/sF66lhvMJPl4ByuhpT0ORM6VtPs=/750x500/68a64cf650044663bace6bb0c9f54bf7/ccmcms-jdf/39808509.jpg",
-   "description": "Découvrez cette recette de pâte de coing. Rapide et facile à préparer, c'est la friandise qu'il faut absolument faire une fois pas an à l'Automne, à la saison des coings.",
+   "image": "https://img-3.journaldesfemmes.fr/kL-1h4RLaHZgkJbHJ2G6Qkg34f8=/750x500/756b51e2a73f4071adc5989611808fda/ccmcms-jdf/39947437.jpg",
+   "description": "Fondantes, délicatement parfumées aux herbes de Provence et faciles à préparer, les endives braisées sont un accompagnement idéal pour sublimer de viandes blanches. Mijotées doucement avec un filet d'huile d'olive et un peu de bouillon,…",
    "ingredients": [
-    "2 kg coing",
-    "1,5 kg sucre",
-    "1 bâton cannelle"
+    "8 endive",
+    "2 c à huile d'olive",
+    "1/4 litre eau",
+    "1/2 cube bouillon de boeuf",
+    "quelque pincée sel",
+    "quelque pincée poivre",
+    "quelque pincée herbes de provence"
    ]
   },
   {
-   "titre": "Quiche aux épinards et au saumon fumé",
-   "url": "https://cuisine.journaldesfemmes.fr/recette/313589-quiche-aux-epinards-et-au-saumon-fume",
+   "titre": "Boeuf braisé aux poireaux",
+   "url": "https://www.cuisineaz.com/recettes/boeuf-braise-aux-poireaux-4506.aspx",
+   "site": "CuisineAZ",
+   "blog": false,
+   "note": 4.9,
+   "avis": 75,
+   "minutes": 110,
+   "categorie": "Boeuf",
+   "saison": [
+    "Poireau"
+   ],
+   "image": "https://img.cuisineaz.com/1000x562/2013/12/20/i89394-photo-de-boeuf-braise-aux-poireaux.jpeg",
+   "description": "Cette recette vous est proposée par Dominique Boute, nutritionniste et fondateur de monregimeperso.",
+   "ingredients": [
+    "1 kg Bœuf à braiser",
+    "1 kg Poireau(x)",
+    "100 ml Vin blanc sec",
+    "1 c. à soupe Concentré de tomate",
+    "1 c. à soupe Margarine",
+    "1 Bouquet(s) garni(s) (persil, thym, laurier)",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "titre": "Quiche aux poireaux et au chèvre",
+   "url": "https://cuisine.journaldesfemmes.fr/recette/304584-quiche-aux-poireaux-et-au-chevre",
    "site": "Journal des Femmes Cuisine",
    "blog": false,
-   "note": 4.5,
-   "avis": 150,
+   "note": 4.6,
+   "avis": 84,
    "minutes": 15,
-   "categorie": "Quiche au saumon",
+   "categorie": "Quiche au jambon",
    "saison": [
-    "Épinard"
+    "Poireau"
    ],
-   "image": "https://img-3.journaldesfemmes.fr/JTRAMokfzvKNPbP39clUTKhyUm4=/750x500/d8fd7543666e43b18c24c8acf323171d/ccmcms-jdf/39906509.jpg",
-   "description": "Une quiche aux épinards et au saumon fumé, c'est ce mariage classique qui marche à tous les coups. Les épinards apportent leur petit côté végétal et fondant, tandis que le saumon fumé donne ce goût délicat et raffiné.",
+   "image": "https://img-3.journaldesfemmes.fr/yNzt_MB4Ve4MZBJGl4yR8ayMc8g=/750x500/45a01c678cda4cc9bf9557d4e687618c/ccmcms-jdf/39810590.jpg",
+   "description": "C'est une recette de ma maman, plus je la fais, plus je l'apprécie, et je change parfois un peu la composition.",
    "ingredients": [
-    "1 pâte brisée",
-    "3 oeuf",
-    "10 cl crème fraîche épaisse",
-    "350 g Épinard",
-    "100 g saumon fumé",
-    "100 g fromage râpé",
-    "2 c à s beurre",
-    "sel",
+    "1 pâte feuilletée",
+    "2 poireau",
+    "4 oeuf",
+    "25 cl crème semi-épaisse",
+    "1 boîte lardon",
+    "1 bûche de chèvre",
+    "muscade",
     "poivre"
    ]
   },
   {
-   "titre": "Crumble aux pommes et aux coings",
-   "url": "https://www.marmiton.org/recettes/recette_crumble-aux-pommes-et-aux-coings_19562.aspx",
-   "site": "Marmiton",
+   "titre": "Choux de Bruxelles à la moutarde à l'ancienne",
+   "url": "https://cuisine.journaldesfemmes.fr/recette/310537-choux-de-bruxelles-a-la-moutarde-a-l-ancienne",
+   "site": "Journal des Femmes Cuisine",
    "blog": false,
-   "note": 4.9,
-   "avis": 44,
-   "minutes": 50,
-   "categorie": "Dessert",
+   "note": 4.5,
+   "avis": 69,
+   "minutes": 15,
+   "categorie": "Autre mijoté de légumes",
    "saison": [
-    "Coing",
-    "Pomme"
+    "Chou de Bruxelles"
    ],
-   "image": "https://assets.afcdn.com/recipe/20131009/46469_w1024h576c1cx1728cy2412.webp",
-   "description": null,
+   "image": "https://img-3.journaldesfemmes.fr/CubSCNKlFadvmJf94PYJkczszqw=/750x500/5270dacc18644aa88496bf2deb1fdeb2/ccmcms-jdf/40092292.jpg",
+   "description": "Découvrez une recette simple et efficace pour faire aimer les choux de Bruxelles aux enfants ! Nappés d'une sauce onctueuse à la moutarde à l'ancienne et à la crème, ces choux deviennent fondants et savoureux en seulement 40 minutes.",
    "ingredients": [
-    "150 g de farine",
-    "500 g de pommes",
-    "500 g de coings",
-    "130 g de beurre",
-    "120 g de cassonade",
-    "sel fin"
+    "900 g chou de bruxelles",
+    "2 c à s moutarde à l'ancienne",
+    "1 oignon",
+    "25 cl crème fraîche",
+    "1 c à c maïzena",
+    "25 g beurre"
    ]
   },
   {
-   "titre": "Velouté de topinambours au miel",
-   "url": "https://www.marmiton.org/recettes/recette_veloute-de-topinambours-au-miel_88592.aspx",
+   "titre": "Poulet aux choux de Bruxelles",
+   "url": "https://www.marmiton.org/recettes/recette_poulet-aux-choux-de-bruxelles_67083.aspx",
    "site": "Marmiton",
    "blog": false,
-   "note": 5.0,
-   "avis": 49,
-   "minutes": 65,
-   "categorie": "Entrée",
+   "note": 4.7,
+   "avis": 57,
+   "minutes": 55,
+   "categorie": "Plat principal",
    "saison": [
-    "Topinambour"
+    "Chou de Bruxelles"
    ],
-   "image": "https://assets.afcdn.com/recipe/20161120/6136_w1024h576c1cx959cy538.webp",
+   "image": "https://assets.afcdn.com/recipe/20131128/25732_w1024h576c1cx1632cy1224.webp",
    "description": null,
    "ingredients": [
-    "500 g de topinambours",
-    "1 tablettes de bouillon de volaille",
-    "25 cl de crème liquide",
-    "2 cuillères à café de miel",
-    "2 cuillères à soupe d'huile d'olive",
-    "1 pincées de muscade",
+    "500 g de filets de poulet",
+    "400 g de choux de bruxelles",
+    "2 carottes",
+    "1 oignon",
+    "3 cuillères à soupe de sauce soja",
+    "1 cuillère à soupe d'huile d'olive",
+    "poivre",
+    "sel",
+    "sucre"
+   ]
+  },
+  {
+   "titre": "Soupe de navets, lard croustillant et croûtons",
+   "url": "https://cuisine.journaldesfemmes.fr/recette/314922-soupe-de-navets-lard-croustillant-et-croutons",
+   "site": "Journal des Femmes Cuisine",
+   "blog": false,
+   "note": 4.8,
+   "avis": 41,
+   "minutes": 10,
+   "categorie": "Soupe originale",
+   "saison": [
+    "Navet"
+   ],
+   "image": "https://img-3.journaldesfemmes.fr/_aICy-Try2ij-DBX4vPxDw0UpBc=/750x500/0a020926412a479ca10ba7232182f59f/ccmcms-jdf/39896106.jpg",
+   "description": "Un petit effort de présentation et la soupe au lard et aux croûtons, en plus de vous réconforter, prendra une toute autre allure lors de votre prochain dîner. Cette recette marie subtilement la douceur des navets à la saveur fumée du…",
+   "ingredients": [
+    "600 g navet nouveaux ou croissy",
+    "200 g pomme de terre",
+    "1 oignon",
+    "1/2 litre bouillon de volaille",
+    "10 à15 cl lait",
+    "10 cl crème fraîche épaisse",
+    "sel",
+    "poivre",
+    "4 tranche poitrine fumée (pancetta italienne)",
+    "2 tranche pain de campagne",
+    "1 noisette beurre"
+   ]
+  },
+  {
+   "titre": "Tarte aux navets de printemps",
+   "url": "https://www.marmiton.org/recettes/recette_tarte-aux-navets-de-printemps_33373.aspx",
+   "site": "Marmiton",
+   "blog": false,
+   "note": 4.7,
+   "avis": 36,
+   "minutes": 85,
+   "categorie": "Plat principal",
+   "saison": [
+    "Navet"
+   ],
+   "image": "https://assets.afcdn.com/recipe/20130704/33490_w1024h576c1cx1250cy1875.webp",
+   "description": null,
+   "ingredients": [
+    "1 pâte brisée",
+    "1 kg de navet roses",
+    "150 g de lardons",
+    "4 cuillères à soupe de crème épaisse",
+    "2 oeufs + 1 jaune",
+    "40 g de beurre",
+    "2 pincées de sucre",
+    "persil",
     "poivre",
     "sel"
    ]
   },
   {
-   "titre": "Velouté de betteraves",
-   "url": "https://cuisine.journaldesfemmes.fr/recette/309543-veloute-de-betteraves",
-   "site": "Journal des Femmes Cuisine",
-   "blog": false,
-   "note": 4.4,
-   "avis": 78,
-   "minutes": 10,
-   "categorie": "Potage et velouté originaux",
-   "saison": [
-    "Betterave"
-   ],
-   "image": "https://img-3.journaldesfemmes.fr/6q1zMreHpLpmey-8DHL0c4mFTag=/750x500/27c41d5b7fd84a1ebf642242a30eee77/ccmcms-jdf/39807320.jpg",
-   "description": "Légume peu utilisé, la betterave rouge contribue à la recharge de l'organisme en potassium et magnésium.",
-   "ingredients": [
-    "4 betterave crue",
-    "1 oignon",
-    "4 tomate ou une petite boîte de tomates en conserve",
-    "1,5 litre bouillon de volaille ou boeuf (2 tablettes)",
-    "1/2 jus d'un citron",
-    "3 c à s crème fraîche",
-    "20 g beurre"
-   ]
-  },
-  {
-   "titre": "rutabagas au lard et pommes de terre",
-   "url": "https://www.marmiton.org/recettes/recette_rutabagas-au-lard-et-pommes-de-terre_33477.aspx",
+   "titre": "Coquilles Saint Jacques aux endives et à l'orange",
+   "url": "https://www.marmiton.org/recettes/recette_coquilles-saint-jacques-aux-endives-et-a-l-orange_34675.aspx",
    "site": "Marmiton",
    "blog": false,
    "note": 4.8,
-   "avis": 28,
-   "minutes": 50,
-   "categorie": "Plat principal",
+   "avis": 22,
+   "minutes": 60,
+   "categorie": "Entrée",
    "saison": [
-    "Poireau",
-    "Rutabaga"
+    "Endive",
+    "Orange"
    ],
-   "image": "https://assets.afcdn.com/recipe/20191126/103041_w1024h576c1cx1975cy2366cxt0cyt0cxb5600cyb3739.webp",
+   "image": "https://assets.afcdn.com/recipe/20100120/60314_w1024h576c1cx256cy192.webp",
    "description": null,
    "ingredients": [
-    "900 g de rutabagas",
-    "800 g de pommes de terre",
-    "3 poireaux",
-    "200 g de lard fumé",
-    "cornichons"
+    "12 noix de saint-jacques",
+    "8 endives",
+    "50 g de sucre",
+    "1 cuillère à soupe d'eau",
+    "1 noix de beurre",
+    "2 cuillères à soupe de vinaigre de cidre",
+    "50 cl de jus d'orange",
+    "1 orange coupée en rondelles",
+    "1 cuillère à café de maïzena",
+    "poivre",
+    "sel"
    ]
   },
   {
-   "titre": "Saumon mariné et bouillon betterave saumon",
-   "url": "https://www.cuisineaz.com/recettes/saumon-marine-et-bouillon-betterave-saumon-95394.aspx",
+   "titre": "Céleri rave au miel",
+   "url": "https://www.marmiton.org/recettes/recette_celeri-rave-au-miel_47134.aspx",
+   "site": "Marmiton",
+   "blog": false,
+   "note": 4.4,
+   "avis": 38,
+   "minutes": 25,
+   "categorie": "Accompagnement",
+   "saison": [
+    "Céleri-rave"
+   ],
+   "image": "https://assets.afcdn.com/recipe/20130719/56034_w1024h576c1cx1000cy1504.webp",
+   "description": null,
+   "ingredients": [
+    "1 céleri rave",
+    "30 g de beurre",
+    "1 cuillère à soupe de vinaigre de vin",
+    "1 cuillère à soupe de miel",
+    "poivre",
+    "sel",
+    "persil haché"
+   ]
+  },
+  {
+   "titre": "Poireaux du carnaval",
+   "url": "https://www.marmiton.org/recettes/recette_poireaux-du-carnaval_70265.aspx",
+   "site": "Marmiton",
+   "blog": false,
+   "note": 4.8,
+   "avis": 22,
+   "minutes": 30,
+   "categorie": "Plat principal",
+   "saison": [
+    "Poireau"
+   ],
+   "image": "https://assets.afcdn.com/recipe/20130303/5249_w1024h576c1cx256cy192.webp",
+   "description": null,
+   "ingredients": [
+    "300 g de poireaux",
+    "200 g de lardons",
+    "4 portions de Vache qui rit®",
+    "4 pommes de terre",
+    "lait ou crème fraîche",
+    "beurre ou huile",
+    "poivre",
+    "sel"
+   ]
+  },
+  {
+   "titre": "Clémentines aux crevettes et Carré Frais : la recette facile",
+   "url": "https://cuisine.journaldesfemmes.fr/recette/359288-clementines-aux-crevettes-et-carre-frais",
+   "site": "Journal des Femmes Cuisine",
+   "blog": false,
+   "note": 4.8,
+   "avis": 22,
+   "minutes": 20,
+   "categorie": "Entrée froide originale",
+   "saison": [
+    "Clémentine"
+   ],
+   "image": "https://img-3.journaldesfemmes.fr/j3bJzpYWX3PWpBh4q_dHylu-kVM=/750x500/9789c4c9ceab46bba2864d35a05d8b3d/ccmcms-jdf/39889188.jpg",
+   "description": "Envie d'une entrée originale et rafraîchissante ? Cette recette de clémentines farcies aux crevettes et Carré Frais saura surprendre vos convives.",
+   "ingredients": [
+    "4 carré frais (100 g)",
+    "4 clémentine",
+    "200 g crevette rose fraîche de préférence",
+    "Quelques brins aneth",
+    "jus d'un citron",
+    "poivre du moulin"
+   ]
+  },
+  {
+   "titre": "Filets de bar aux clémentines",
+   "url": "https://www.ptitchef.com/recettes/plat/filets-de-bar-aux-clementines-fid-1488086",
+   "site": "Ptitchef",
+   "blog": false,
+   "note": 4.3,
+   "avis": 32,
+   "minutes": 55,
+   "categorie": "Plat",
+   "saison": [
+    "Clémentine"
+   ],
+   "image": "https://www.ptitchef.com/imgupl/recipe/filets-de-bar-aux-clementines--34659p42642.webp",
+   "description": "Recette Plat recette de filets de bar aux clémentines - Recette Ptitchef",
+   "ingredients": [
+    "4 beaux filets de bar",
+    "2 échalotes",
+    "Beurre",
+    "4 à 5 belles clémentines",
+    "15 cl de vin blanc",
+    "25 cl de crème liquide allégée",
+    "zestes",
+    "Sel",
+    "Poivre noir",
+    "Quelques baies roses",
+    "Quelques feuilles d'estragon"
+   ]
+  },
+  {
+   "titre": "Dorade aux oranges",
+   "url": "https://www.marmiton.org/recettes/recette_dorade-aux-oranges_25054.aspx",
+   "site": "Marmiton",
+   "blog": false,
+   "note": 4.5,
+   "avis": 26,
+   "minutes": 45,
+   "categorie": "Plat principal",
+   "saison": [
+    "Orange"
+   ],
+   "image": "https://assets.afcdn.com/recipe/20130512/57919_w1024h576c1cx256cy192.webp",
+   "description": null,
+   "ingredients": [
+    "1 dorade entière",
+    "1 citron",
+    "1 orange",
+    "10 cl de vin blanc",
+    "poivre",
+    "sel",
+    "aneth",
+    "huile d'olive"
+   ]
+  },
+  {
+   "titre": "Tarte poire kiwi",
+   "url": "https://www.cuisineaz.com/recettes/tarte-poire-kiwi-58315.aspx",
+   "site": "CuisineAZ",
+   "blog": false,
+   "note": 4.9,
+   "avis": 12,
+   "minutes": 50,
+   "categorie": "Tartes Aux Poires",
+   "saison": [
+    "Kiwi",
+    "Poire"
+   ],
+   "image": "https://img.cuisineaz.com/1000x562/2013/12/20/i7030-tarte-poire-kiwi.jpeg",
+   "description": null,
+   "ingredients": [
+    "1 rouleau Pâte sablée",
+    "4 Poire(s)",
+    "5 Kiwis",
+    "3 c. à soupe Sucre",
+    "Beurre"
+   ]
+  },
+  {
+   "titre": "Cabillaud sauce orange romarin, risotto d’endives aux éclats de châtaignes",
+   "url": "https://www.cuisineaz.com/recettes/cabillaud-sauce-orange-romarin-risotto-d-endives-aux-eclats-de-chataignes-95188.aspx",
    "site": "CuisineAZ",
    "blog": false,
    "note": 5.0,
    "avis": 11,
    "minutes": null,
-   "categorie": "Saumon",
+   "categorie": "Cabillaud",
    "saison": [
-    "Betterave",
-    "Céleri",
-    "Navet"
+    "Châtaigne",
+    "Endive"
    ],
-   "image": "https://img.cuisineaz.com/676x380/2017/01/24/i118779-saumon-marine-et-bouillon-betterave-saumon.jpeg",
-   "description": "Un saumon mariné repose sur un bouillon de betterave où plonge également une seconde betterave crue râpée, pour un accord terre et poisson affirmé. Coriandre et gingembre parfument l'ensemble, les mini navets et la mangue apportant…",
+   "image": "https://img.cuisineaz.com/327x183/2017/01/24/i118573-cabillaud-sauce-orange-romarin-risotto-d-endives-aux-eclats-de-chataignes.jpeg",
+   "description": "Laissez-vous tenter par un plat qui réchauffe l’hiver ! Ce cabillaud tendre s’habille d’une sauce à l’orange parfumée au romarin.",
    "ingredients": [
-    "1 Saumon",
-    "4 Betterave crue",
-    "Beurre",
-    "1 Betterave",
-    "1 botte(s) Coriandre",
-    "1 racine Racine de gingembre",
-    "8 Mini(s) navet(s)",
-    "1 Mangue(s)",
-    "1 Branche(s) de céleri",
-    "1 Échalote(s)",
-    "1 tranche(s) Lardons fumés"
+    "4 Pavé(s), Sauce",
+    "Jus",
+    "1 branche(s) Romarin",
+    "20 cl Crème fleurette",
+    "25 g Beurre",
+    "200 g Châtaigne(s)",
+    "5 Endive(s)",
+    "10 cl Bouillon de volaille",
+    "4 tranche(s) Coppa"
    ]
   },
   {
-   "titre": "Crumble pomme-kiwi à la noix de coco",
-   "url": "https://www.ptitchef.com/recettes/dessert/crumble-pomme-kiwi-a-la-noix-de-coco-fid-1523481",
-   "site": "Ptitchef",
+   "titre": "Velouté de céleri-rave aux 2 pommes",
+   "url": "https://www.cuisineaz.com/recettes/veloute-de-celeri-rave-aux-2-pommes-99676.aspx",
+   "site": "CuisineAZ",
    "blog": false,
-   "note": 4.1,
-   "avis": 30,
-   "minutes": 40,
-   "categorie": "Dessert",
+   "note": 5.0,
+   "avis": 11,
+   "minutes": 45,
+   "categorie": "Veloutés",
    "saison": [
-    "Kiwi",
+    "Céleri-rave",
     "Pomme"
    ],
-   "image": "https://www.ptitchef.com/imgupl/recipe/crumble-pomme-kiwi-a-la-noix-de-coco--57953p74596.webp",
-   "description": "Recette Dessert recette de crumble pomme-kiwi à la noix de coco",
+   "image": "https://img.cuisineaz.com/1200x675/2017/11/17/i134245-veloute-de-celeri-rave-aux-2-pommes.jpeg",
+   "description": "Rien de tel qu'une bonne soupe pour se réchauffer ! Aujourd'hui nous vous proposons de réaliser un velouté de céleri-rave aux pommes de terre et à la pomme.",
    "ingredients": [
-    "2 kiwis jaunes",
-    "2 pommes",
-    "1/2 citron",
-    "25 g de beurre",
-    "40 g de sucre",
-    "1 pincée de cannelle en poudre",
-    "50g de noix de coco râpée",
-    "50 g d'amandes hachées",
-    "50 g de farine",
-    "50 g de beurre",
-    "50 g de sucre roux"
+    "0.5 boule Céleri rave",
+    "1 Pomme(s)",
+    "Pomme(s) de terre",
+    "1 cube(s) Bouillon de volaille",
+    "70 cl Eau",
+    "5 cl Crème liquide",
+    "l Sel poivre"
    ]
   },
   {
-   "titre": "Crème de chou-fleur, coco et saumon fumé",
-   "url": "https://www.ptitchef.com/recettes/entree/creme-de-chou-fleur-coco-et-saumon-fume-fid-1572289",
-   "site": "Ptitchef",
-   "blog": false,
-   "note": 4.5,
-   "avis": 31,
-   "minutes": 45,
-   "categorie": "Entrée",
-   "saison": [
-    "Chou-fleur"
-   ],
-   "image": "https://www.ptitchef.com/imgupl/recipe/creme-de-chou-fleur-coco-et-saumon-fume--457617p713572.webp",
-   "description": "Pour l'entrée, découvrez une nouvelle manière de déguster le chou-fleur ! Ici, on vous le présente en crème associé à du lait de coco et parsemé de saumon fumé.",
-   "ingredients": [
-    "1/2 chou-fleur",
-    "40 cl de lait de coco",
-    "2 tranches de saumon fumé",
-    "Graines de sésame"
-   ]
-  },
-  {
-   "titre": "Chips de kale",
-   "url": "https://www.marmiton.org/recettes/recette_chips-de-kale_227778.aspx",
-   "site": "Marmiton",
+   "titre": "Galettes de panais au fromage blanc",
+   "url": "https://www.cuisineaz.com/recettes/galettes-de-panais-au-fromage-blanc-71595.aspx",
+   "site": "CuisineAZ",
    "blog": false,
    "note": 4.9,
-   "avis": 23,
+   "avis": 16,
    "minutes": 30,
-   "categorie": "Amuse-gueule",
-   "saison": [
-    "Chou kale"
-   ],
-   "image": "https://assets.afcdn.com/recipe/20160223/2325_w1024h576c1cx250cy375.webp",
-   "description": null,
-   "ingredients": [
-    "1 bottes de kale lavée et séchée",
-    "huile d'olive",
-    "sel"
-   ]
-  },
-  {
-   "titre": "Betteraves mimosa",
-   "url": "https://www.ptitchef.com/recettes/entree/betteraves-mimosa-fid-1490054",
-   "site": "Ptitchef",
-   "blog": false,
-   "note": 4.3,
-   "avis": 36,
-   "minutes": 35,
-   "categorie": "Entrée",
-   "saison": [
-    "Betterave"
-   ],
-   "image": "https://www.ptitchef.com/imgupl/recipe/betteraves-mimosa--36690p45051.webp",
-   "description": "Pour changer des traditionnels oeufs mimosa !",
-   "ingredients": [
-    "3 betteraves (3 grosses ou 6 petites cuites)",
-    "3 oeufs",
-    "1 boite de thon",
-    "1 boite de maïs (petite boite)",
-    "1 yaourt nature",
-    "2 cuillères à soupe de ciboulette ciselée",
-    "3 cuillères à soupe d'huile d'olive",
-    "1 cuillère à café bombée de moutarde à l'ancienne",
-    "1/2 jus de citron",
-    "sel",
-    "poivre"
-   ]
-  },
-  {
-   "titre": "Velouté de panais au miel",
-   "url": "https://www.marmiton.org/recettes/recette_veloute-de-panais-au-miel_31443.aspx",
-   "site": "Marmiton",
-   "blog": false,
-   "note": 4.3,
-   "avis": 30,
-   "minutes": 50,
-   "categorie": "Entrée",
+   "categorie": "Entrées",
    "saison": [
     "Panais"
    ],
-   "image": "https://assets.afcdn.com/recipe/20121101/2001_w1024h576c1cx256cy192.webp",
-   "description": null,
+   "image": "https://img.cuisineaz.com/1200x675/2015/11/17/i94999-galettes-de-panais-au-fromage-blanc.jpg",
+   "description": "Des galettes de légumes râpés, panais et carotte, liées avec deux œufs, de la fécule de maïs et deux cuillerées de fromage blanc, relevées de muscade. Le panais revient sur les marchés en novembre et donne à ces galettes un goût doux,…",
    "ingredients": [
-    "4 panais",
-    "1 oignons",
-    "1 cuillères à soupe d'huile d'olive",
-    "1 l de bouillon de légumes",
-    "poivre",
-    "sel",
-    "miel d'acacia (ou sirop d'érable)"
-   ]
-  },
-  {
-   "titre": "Potée aux choux de Bruxelles",
-   "url": "https://www.cuisineaz.com/recettes/potee-aux-choux-de-bruxelles-36284.aspx",
-   "site": "CuisineAZ",
-   "blog": false,
-   "note": 5.0,
-   "avis": 12,
-   "minutes": 40,
-   "categorie": "Pot Au Feu",
-   "saison": [
-    "Chou de Bruxelles",
-    "Céleri-rave"
-   ],
-   "image": "https://img.cuisineaz.com/1023x575/2024/12/08/i202945-potee-aux-choux-de-bruxelles.jpg",
-   "description": "Offrez-vous une parenthèse chaleureuse avec notre savoureuse potée aux choux de Bruxelles, un plat réconfortant qui ravit les papilles. Le mélange savoureux de paleron de boeuf tendre, de légumes croquants et de bouillon parfumé s'allie…",
-   "ingredients": [
-    "800 g Paleron de boeuf",
-    "750 g Chou(x) de Bruxelle",
-    "500 g Carotte(s)",
-    "250 g Céleri rave",
-    "10 brin(s) Persil",
-    "1 tablette(s) Bouillon de légumes",
-    "2 pincée(s) Muscade",
+    "2 Panais",
+    "1 Carotte(s)",
+    "2 Œuf(s)",
+    "2 c. à soupe Fécule de maïs",
+    "2 c. à soupe Fromage blanc",
+    "Muscade",
     "Sel poivre"
    ]
   },
   {
-   "titre": "Gratin de rutabaga et pommes de terre à l'origan",
-   "url": "https://www.cuisineaz.com/recettes/gratin-de-rutabaga-et-pommes-de-terre-a-l-origan-64239.aspx",
-   "site": "CuisineAZ",
-   "blog": false,
-   "note": 4.9,
-   "avis": 12,
-   "minutes": 50,
-   "categorie": "Gratin De Pommes De Terre",
-   "saison": [
-    "Poireau",
-    "Rutabaga"
-   ],
-   "image": "https://img.cuisineaz.com/1200x675/2014/02/24/i59320-gratin-de-rutabaga-et-pommes-de-terre-a-l-origan.jpg",
-   "description": null,
-   "ingredients": [
-    "200 g Pomme(s) de terre",
-    "300 g Rutabaga",
-    "300 g Poireau(x)",
-    "8 ml Huile d'olive",
-    "7 g Beurre non salé",
-    "110 g Mozzarella",
-    "1 g Origan séché",
-    "Sel",
-    "Poivre"
-   ]
-  },
-  {
-   "titre": "Papillotes de saumon à la fondue de poireaux",
-   "url": "https://www.cuisineaz.com/recettes/papillotes-de-saumon-a-la-fondue-de-poireaux-48894.aspx",
-   "site": "CuisineAZ",
-   "blog": false,
-   "note": 4.8,
-   "avis": 12,
-   "minutes": 30,
-   "categorie": "Saumon",
-   "saison": [
-    "Blette",
-    "Poireau"
-   ],
-   "image": "https://img.cuisineaz.com/1200x675/default/default-1200x675.webp",
-   "description": "Très facile, très rapide et délicieux !",
-   "ingredients": [
-    "4 pavé(s) Saumon",
-    "4 Blanc(s) de poireau(x)",
-    "30 g Beurre",
-    "1 tablette(s) Blette"
-   ]
-  },
-  {
-   "titre": "Flan de chou-fleur au chèvre",
-   "url": "https://www.cuisineaz.com/recettes/flan-de-chou-fleur-au-chevre-126220.aspx",
+   "titre": "Poire pochée aux épices",
+   "url": "https://www.cuisineaz.com/recettes/poire-pochee-aux-epices-83934.aspx",
    "site": "CuisineAZ",
    "blog": false,
    "note": 5.0,
-   "avis": 15,
-   "minutes": 35,
-   "categorie": "Flans Sales",
-   "saison": [
-    "Chou-fleur"
-   ],
-   "image": "https://img.cuisineaz.com/662x372/2016/07/13/i92138-flan-chou-fleur.jpg",
-   "description": "Faites entrer le soleil dans votre cuisine avec ce flan de chou-fleur au chèvre ! Le chou-fleur, souvent star de nos marchés de l’automne au printemps, s’allie ici à la douceur du fromage de chèvre et à un brin de romarin.",
-   "ingredients": [
-    "0.5 Chou-fleur",
-    "3 Œuf(s)",
-    "25 cl Crème fraîche",
-    "1 Fromage de chèvre",
-    "1 bouquet(s) Romarin"
-   ]
-  },
-  {
-   "titre": "Choux de Bruxelles aux lardons et aux champignons",
-   "url": "https://www.marmiton.org/recettes/recette_choux-de-bruxelles-aux-lardons-et-aux-champignons_313249.aspx",
-   "site": "Marmiton",
-   "blog": false,
-   "note": 4.9,
-   "avis": 13,
-   "minutes": 30,
-   "categorie": "Accompagnement",
-   "saison": [
-    "Chou de Bruxelles"
-   ],
-   "image": "https://assets.afcdn.com/recipe/20131124/54136_w1024h576c1cx480cy360.webp",
-   "description": null,
-   "ingredients": [
-    "500 g de choux de bruxelles frais",
-    "150 g de lardons",
-    "150 g de champignons de Paris",
-    "1 cuillères à café de vinaigre balsamique",
-    "sel",
-    "poivre"
-   ]
-  },
-  {
-   "titre": "Paupiette de chou à la chair à saucisse",
-   "url": "https://www.cuisineaz.com/recettes/paupiette-de-chou-a-la-chair-a-saucisse-86511.aspx",
-   "site": "CuisineAZ",
-   "blog": false,
-   "note": 4.9,
-   "avis": 13,
-   "minutes": 70,
-   "categorie": "Plats",
-   "saison": [
-    "Chou"
-   ],
-   "image": "https://img.cuisineaz.com/1200x675/2016/04/12/i106369-paupiette-de-chou-a-la-chair-a-saucisse.jpg",
-   "description": null,
-   "ingredients": [
-    "6 feuilles Chou vert",
-    "400 g Chair à saucisse(s)",
-    "1 verre(s) Riz blanc",
-    "1 Oignon(s)",
-    "1 Œuf(s)",
-    "10 brin(s) Persil frais",
-    "1 cube(s) Bouillon de volaille",
-    "1 pincée(s) Cumin en poudre",
-    "Huile d'olive",
-    "Sel poivre"
-   ]
-  },
-  {
-   "titre": "Potage au céleri rave",
-   "url": "https://www.marmiton.org/recettes/recette_potage-au-celeri-rave_220600.aspx",
-   "site": "Marmiton",
-   "blog": false,
-   "note": 4.6,
-   "avis": 15,
-   "minutes": 22,
-   "categorie": "Entrée",
-   "saison": [
-    "Céleri-rave"
-   ],
-   "image": "https://assets.afcdn.com/recipe/20111227/61875_w1024h576c1cx256cy192.webp",
-   "description": null,
-   "ingredients": [
-    "1 céleri rave",
-    "2 carottes",
-    "3 pommes -de-terre",
-    "1 oignons",
-    "1 cubes de bouillon de poule",
-    "huile d'olive",
-    "eau",
-    "sel",
-    "poivre",
-    "curry",
-    "persil",
-    "crème fraîche"
-   ]
-  },
-  {
-   "titre": "Quiche au chou-fleur",
-   "url": "https://cuisine.journaldesfemmes.fr/recette/361006-quiche-au-chou-fleur",
-   "site": "Journal des Femmes Cuisine",
-   "blog": false,
-   "note": 4.6,
-   "avis": 15,
-   "minutes": 10,
-   "categorie": "Quiche au jambon",
-   "saison": [
-    "Chou-fleur"
-   ],
-   "image": "https://img-3.journaldesfemmes.fr/s3IaIaONQMV_NwlNlrAgY1RjnfU=/750x500/1d076cf42f474d409d1cb1c85682d2bd/ccmcms-jdf/39871107.jpg",
-   "description": "Ce dimanche soir, pas forcément envie de se mettre en cuisine pour de la haute gastronomie. Mais, comme il me restait quelques bouquets de chou-fleur poêlés de la veille, j'ai trouvé un petit plat sympa et facile à faire : une bonne…",
-   "ingredients": [
-    "1 pâte feuilletée",
-    "100 g chou-fleur",
-    "3 oeuf",
-    "20 cl crème fraîche",
-    "fromage râpé",
-    "100 g lardon",
-    "2 c à s moutarde",
-    "sel",
-    "poivre"
-   ]
-  },
-  {
-   "titre": "Cake brocoli et jambon cru",
-   "url": "https://cuisine.journaldesfemmes.fr/recette/320585-cake-brocoli-et-jambon-cru",
-   "site": "Journal des Femmes Cuisine",
-   "blog": false,
-   "note": 4.3,
-   "avis": 17,
-   "minutes": 20,
-   "categorie": "Cake au jambon",
-   "saison": [
-    "Brocoli"
-   ],
-   "image": "https://img-3.journaldesfemmes.fr/QICmDeURImQCTPBIXqoEVk9e8qA=/750x500/1afc4591f99640ebbdca9c059f4e87a8/ccmcms-jdf/39901009.jpg",
-   "description": "Un cake équilibré qui, accompagné d'une salade verte, peut faire office de repas. Envie d'un plat savoureux et équilibré ?",
-   "ingredients": [
-    "200 g farine",
-    "3 oeuf",
-    "1 sachet levure",
-    "70 g gruyère râpé",
-    "15 cl crème liquide allégée (3% de matières grasses)",
-    "10 cl huile d'olive",
-    "200 g brocoli",
-    "150 g lamelle de jambon cru",
-    "sel",
-    "poivre"
-   ]
-  },
-  {
-   "titre": "Crumble de céleri-rave au chèvre",
-   "url": "https://cuisine.journaldesfemmes.fr/recette/319078-crumble-de-celeri-rave-au-chevre",
-   "site": "Journal des Femmes Cuisine",
-   "blog": false,
-   "note": 4.5,
    "avis": 14,
-   "minutes": 20,
-   "categorie": "Crumble de légumes",
+   "minutes": 35,
+   "categorie": "Fruits Cuisines",
    "saison": [
-    "Céleri-rave"
+    "Poire"
    ],
-   "image": "https://img-3.journaldesfemmes.fr/wM6nX0ISq3Gv9BrNJahw9uyuQAo=/750x500/1d96847ecd474272ab98bd646b7806de/ccmcms-jdf/39914065.jpg",
-   "description": "Je vous propose une bonne recette de crumble de céleri-rave au chèvre, un plat familial à déguster au dîner. Cette recette originale et réconfortante marie les saveurs douces du céleri-rave aux notes prononcées du fromage de chèvre.",
+   "image": "https://img.cuisineaz.com/1200x675/2015/10/27/i93649-poire-pochee-aux-epices.jpg",
+   "description": "Quand l’automne s’installe, les poires dévoilent toute leur douceur. Ici, elles se parent d’épices chaleureuses, dans un bain de vin blanc parfumé.",
    "ingredients": [
-    "250 g céleri-rave",
-    "jus d'un citron",
-    "20 cl crème liquide",
-    "1/2 bûche fromage de chèvre",
-    "sel",
+    "4 Poire(s)",
+    "1 Bouteille(s) Vin blanc",
+    "4 c. à soupe Sucre",
+    "4 gousse(s) Cardamome",
+    "2 Etoile de Badiane"
+   ]
+  },
+  {
+   "titre": "Tajine de poulet au potiron",
+   "url": "https://www.marmiton.org/recettes/recette_tajine-de-poulet-au-potiron_23304.aspx",
+   "site": "Marmiton",
+   "blog": false,
+   "note": 4.7,
+   "avis": 15,
+   "minutes": 75,
+   "categorie": "Plat principal",
+   "saison": [
+    "Courge"
+   ],
+   "image": "https://assets.afcdn.com/recipe/20171102/74253_w1024h576c1cx1920cy2880cxt0cyt0cxb3840cyb5760.webp",
+   "description": null,
+   "ingredients": [
+    "1 poulet fermier",
+    "3 oignons",
+    "1 gousse d'ail",
+    "1 kg de potiron",
+    "50 g de beurre",
     "poivre",
-    "1 oignon",
-    "1 c à c huile",
-    "80 g farine",
-    "80 g flocons d'avoine",
-    "80 g beurre"
+    "sel",
+    "1 cuillère à café de safran",
+    "2 huile d'olive",
+    "50 g de raisins secs"
    ]
   },
   {
-   "titre": "Tarte tatin de coings",
-   "url": "https://www.ptitchef.com/recettes/dessert/tarte-tatin-de-coings-fid-1170194",
-   "site": "Ptitchef",
+   "titre": "Velouté de poireaux et marrons",
+   "url": "https://www.marmiton.org/recettes/recette_veloute-de-poireaux-et-marrons_65666.aspx",
+   "site": "Marmiton",
    "blog": false,
-   "note": 4.5,
+   "note": 4.4,
    "avis": 12,
-   "minutes": 50,
-   "categorie": "Dessert",
-   "saison": [
-    "Coing"
-   ],
-   "image": "https://www.ptitchef.com/imgupl/recipe/tarte-tatin-de-coings--441442p682785.webp",
-   "description": "Recette Dessert recette de tarte tatin aux coings et épices",
-   "ingredients": [
-    "Une pâte brisée",
-    "1 kg de coings",
-    "200 g de sucre",
-    "3 cuillères à soupe de beurre"
-   ]
-  },
-  {
-   "titre": "Velouté d'endives et chou-fleur au lait de coco",
-   "url": "https://www.ptitchef.com/recettes/entree/veloute-d-endives-et-choux-fleur-au-lait-coco-fid-1426217",
-   "site": "Ptitchef",
-   "blog": false,
-   "note": 3.8,
-   "avis": 11,
    "minutes": 25,
    "categorie": "Entrée",
    "saison": [
-    "Chou-fleur",
-    "Endive"
-   ],
-   "image": "https://www.ptitchef.com/imgupl/recipe/veloute-d-endives-et-chou-fleur-au-lait-de-coco--28997p35924.webp",
-   "description": "Recette Entrée recette de velouté d'endives et chou-fleur au lait coco",
-   "ingredients": [
-    "2 endives moyennes",
-    "1/2 chou fleur",
-    "1/2 boite de lait coco",
-    "sel",
-    "poivre"
-   ]
-  },
-  {
-   "titre": "Endives à la forestière, sauce moutardée",
-   "url": "https://www.marmiton.org/recettes/recette_endives-a-la-forestiere-sauce-moutardee_25095.aspx",
-   "site": "Marmiton",
-   "blog": false,
-   "note": 4.8,
-   "avis": 6,
-   "minutes": 80,
-   "categorie": "Plat principal",
-   "saison": [
-    "Endive",
+    "Châtaigne",
     "Poireau"
    ],
-   "image": "https://assets.afcdn.com/recipe/20160202/57683_w1024h576c1cx320cy240.webp",
+   "image": "https://assets.afcdn.com/recipe/20100120/60033_w1024h576c1cx256cy192.webp",
    "description": null,
    "ingredients": [
-    "8 endives",
-    "4 poireaux",
-    "250 g de champignons de couche",
-    "4 cuillères à soupe d'huile d'olive",
-    "30 cl de crème fraîche épaisse",
-    "2 cuillères à soupe de moutarde à l'ancienne",
-    "poivre",
-    "sel"
+    "3 poireaux",
+    "1 pomme de terre",
+    "250 g de marrons cuits entiers",
+    "1 oignon",
+    "huile d'olive",
+    "3 dés de bouillons",
+    "1.5 l d'eau"
    ]
   },
   {
-   "titre": "Quiche aux bettes, roquefort et raisins secs",
-   "url": "https://www.ptitchef.com/recettes/entree/quiche-aux-bettes-roquefort-et-raisins-secs-fid-1046875",
+   "titre": "Verrines de mousse de betterave aux noix et graines de sésame",
+   "url": "https://cuisine.journaldesfemmes.fr/recette/3126822-verrines-de-mousse-de-betterave-aux-noix-et-graines-de-sesame",
+   "site": "Journal des Femmes Cuisine",
+   "blog": false,
+   "note": 4.9,
+   "avis": 11,
+   "minutes": 10,
+   "categorie": "Entrée froide originale",
+   "saison": [
+    "Betterave"
+   ],
+   "image": "https://img-3.journaldesfemmes.fr/heeZyvuIFDP9m1j8LPKGnWZm10c=/750x500/cdf3796700284c52869a3c4d2e886604/ccmcms-jdf/39711797.jpg",
+   "description": "Avec ce rose vif, on voit forcément la vie en rose, idéal pour fêter la St Valentin. On a juste envie de savourer cette entrée raffinée et colorée qui éveillera vos papilles : les verrines de mousse de betterave aux noix et graines de…",
+   "ingredients": [
+    "150 g betterave cuite",
+    "60 g fromage frais aux herbes",
+    "10 cl crème fraîche liquide",
+    "persil plat",
+    "2 c à c graine de sésame",
+    "2 c à s noix concassée",
+    "1 c à c baie rose",
+    "sel",
+    "poivre",
+    "1/2 oignon rouge",
+    "1 c à c vinaigre balsamique",
+    "1 c à c huile d'olive"
+   ]
+  },
+  {
+   "titre": "Brochettes de lotte au miel et à l'orange",
+   "url": "https://www.ptitchef.com/recettes/plat/brochettes-de-lotte-au-miel-et-a-l-orange-fid-1095606",
    "site": "Ptitchef",
    "blog": false,
-   "note": 4.3,
-   "avis": 8,
-   "minutes": 65,
-   "categorie": "Entrée",
+   "note": 4.2,
+   "avis": 16,
+   "minutes": 25,
+   "categorie": "Plat",
    "saison": [
-    "Blette"
+    "Orange"
    ],
-   "image": "https://www.ptitchef.com/imgupl/recipe/quiche-aux-bettes-roquefort-et-raisins-secs--17209p21509.webp",
-   "description": "Recette Entrée recette de quiche aux bettes, roquefort et raisins secs",
+   "image": "https://www.ptitchef.com/imgupl/recipe/brochettes-de-lotte-au-miel-et-a-l-orange--439960p680780.webp",
+   "description": "Ces brochettes de lotte sont préparées avec des cubes de lotte marinés dans un mélange savoureux de miel , jus d'orange , gingembre et épices , puis grillés à la perfection. Chaque bouchée offre une texture tendre et une explosion de…",
    "ingredients": [
-    "1 pâte brisée (réalisée ici avec de la farine dépeautre complète)",
-    "1 petite botte de bettes (10 pieds)",
-    "150 g de roquefort",
-    "1 grosse poignée de raisins secs",
-    "1 uf",
-    "2 cs bombées de crème épaisse",
-    "1 poignée de pignons de pin"
+    "8 filets de lotte",
+    "10 tiges de coriandre émincées",
+    "Le zeste d'une orange",
+    "Le jus d'1/2 orange",
+    "1 morceau de 2 cm de gingembre râpé",
+    "1 petit piment",
+    "1 cuillère à soupe de miel aux fleurs",
+    "1 cuillère à soupe de sauce soja",
+    "1 cuillère à café de curcuma",
+    "2 pincées de cannelle moulue",
+    "Sel"
    ]
   },
   {
-   "titre": "Gratin de pâtes à la raclette et aux légumes : facile et anti-gaspi",
-   "url": "https://www.hervecuisine.com/recette/recette-gratin-pates-raclette-legumes/",
+   "titre": "Hachis parmentier aux choux de bruxelles",
+   "url": "https://www.ptitchef.com/recettes/plat/hachis-parmentier-aux-choux-de-bruxelles-fid-1486466",
+   "site": "Ptitchef",
+   "blog": false,
+   "note": 4.1,
+   "avis": 10,
+   "minutes": 50,
+   "categorie": "Plat",
+   "saison": [
+    "Chou de Bruxelles"
+   ],
+   "image": "https://www.ptitchef.com/imgupl/recipe/hachis-parmentier-aux-choux-de-bruxelles--33284p40946.webp",
+   "description": "Recette Plat recette de hachis parmentier aux choux de bruxelles - Recette Ptitchef",
+   "ingredients": [
+    "800 gr de viande hachée",
+    "2 oignons",
+    "500 gr de choux de Bruxelles",
+    "2 gousses d?ail",
+    "1 kg de pommes de terre",
+    "150 gr de fromage râpé",
+    "Beurre",
+    "Sel, poivre muscade"
+   ]
+  },
+  {
+   "titre": "Cake au kaki et crumble aux noisettes : recette facile",
+   "url": "https://www.hervecuisine.com/recette/cake-crumble-kaki-noisettes/",
    "site": "Hervé Cuisine",
    "blog": true,
    "note": null,
    "avis": null,
-   "minutes": 50,
-   "categorie": "Plats, Recette anti gaspi",
+   "minutes": 65,
+   "categorie": "Desserts, Desserts aux fruits",
    "saison": [
-    "Brocoli"
+    "Pomme"
    ],
-   "image": "https://www.hervecuisine.com/wp-content/uploads/2026/11/gratin-de-pates-raclette.jpg",
-   "description": "Un reste de pâtes, quelques légumes et du fromage à raclette dans le réfrigérateur ? Voilà de quoi préparer un gratin de pâtes à la raclette et aux légumes, facile et généreux !",
+   "image": "https://www.hervecuisine.com/wp-content/uploads/2026/11/cake-au-kaki.jpeg",
+   "description": "Aujourd’hui, je vous propose une recette qui a fait l’unanimité à la maison : un cake crumble au kaki Ribera del Xúquer AOP (le kaki « pomme », avec une double texture absolument délicieuse ! D’un côté, un gâteau moelleux, parfumé à la…",
    "ingredients": [
-    "500 à 600 g de pâtes déjà cuites, des macaronis par exemple",
-    "300 à 500 g de légumes au choix : brocoli, carottes, champignons, courge…",
-    "Une dizaine de tranches de fromage à raclette",
-    "Facultatif : du poulet déjà cuit, des dés de jambon ou un reste de charcuterie",
-    "50 g de beurre",
-    "50 g de farine",
-    "500 ml de lait",
-    "De la noix de muscade râpée",
-    "Du sel et du poivre"
+    "2 à 3 kakis pomme (300 g)",
+    "200 g de farine T55 ou T80",
+    "100 g de beurre fondu (ou 70 g d’huile neutre)",
+    "3 œufs",
+    "100 g de sucre",
+    "1 sachet de levure chimique",
+    "50 ml de lait ou de boisson végétale",
+    "1 cuillère à café de cannelle",
+    "½ cuillère à café de gingembre moulu",
+    "¼ de cuillère à café de muscade",
+    "1 cuillère à café d’extrait de vanille"
+   ]
+  },
+  {
+   "titre": "Cassolettes d'andouille au panais et poivre moutarde",
+   "url": "https://www.ptitchef.com/recettes/plat/cassolettes-d-andouille-au-panais-et-poivre-moutarde-fid-1506029",
+   "site": "Ptitchef",
+   "blog": false,
+   "note": 5.0,
+   "avis": 4,
+   "minutes": 26,
+   "categorie": "Plat",
+   "saison": [
+    "Panais"
+   ],
+   "image": "https://www.ptitchef.com/imgupl/recipe/cassolettes-d-andouille-au-panais-et-poivre-moutarde--46960p57466.webp",
+   "description": "Cette semaine, j'ai composé un nouveau mélange d'épices. Il est relevé à souhait sans être pimenté : Le Poivre de Moutarde du petit Bistro !",
+   "ingredients": [
+    "1 panais de 300 gr",
+    "2 tranches d'Andouilles de 2 mm d'épaisseur",
+    "1 cuillère à soupe de moutarde à l'ancienne",
+    "1 cuillère à soupe de crème fraîche",
+    "ou de yaourt de brebis ( ou normal )",
+    "2 oignons moyens.",
+    "1 filet d'huile d'olive",
+    "1 noix de beurre demi-sel",
+    "2 cuillères à soupe de lait",
+    "Sel, Poivre de Moutarde",
+    "ciboulette ciselée."
+   ]
+  },
+  {
+   "titre": "Galettes à la fondue de poireaux et au surimi",
+   "url": "https://www.ptitchef.com/recettes/plat/galettes-a-la-fondue-de-poireaux-et-au-surimi-fid-1365193",
+   "site": "Ptitchef",
+   "blog": false,
+   "note": 4.3,
+   "avis": 4,
+   "minutes": 50,
+   "categorie": "Plat",
+   "saison": [
+    "Poireau"
+   ],
+   "image": "https://www.ptitchef.com/imgupl/recipe/galettes-a-la-fondue-de-poireaux-et-au-surimi--24249p29964.webp",
+   "description": "Recette Plat recette de galettes à la fondue de poireaux et surimi - Recette Ptitchef",
+   "ingredients": [
+    "4 galettes au sarrasin",
+    "2 poireaux",
+    "12 bâtonnets de surimi",
+    "200g demmental râpé",
+    "20cl de crème fraîche",
+    "1 pincée de muscade râpée",
+    "1 c à s de ciboulette",
+    "Sel, poivre"
+   ]
+  },
+  {
+   "titre": "Chou kale mijoté aux saucisses fumées et poitrine fumée",
+   "url": "https://www.ptitchef.com/recettes/plat/chou-kale-mijote-aux-saucisses-fumees-et-poitrine-fumee-fid-1616243",
+   "site": "Ptitchef",
+   "blog": false,
+   "note": 5.0,
+   "avis": 1,
+   "minutes": 150,
+   "categorie": "Plat",
+   "saison": [
+    "Chou kale"
+   ],
+   "image": "https://www.ptitchef.com/imgupl/recipe/chou-kale-mijote-aux-saucisses-fumees-et-poitrine-fumee--505497p920378.webp",
+   "description": "Direction le nord de l’Allemagne avec ce chou kale mijoté aux saucisses fumées et à la poitrine de porc , inspiré du traditionnel Grünkohl mit Pinkel et adapté avec des ingrédients faciles à trouver en France. Le kale mijote doucement…",
+   "ingredients": [
+    "600 g de chou kale frais",
+    "2 oignons",
+    "25 g de graisse de canard (ou d’oie)",
+    "250 ml de bouillon de bœuf",
+    "1 c. à soupe de moutarde",
+    "1 c. à soupe de flocons d’avoine fins",
+    "Sel",
+    "Poivre",
+    "4 saucisses fumées d’environ 100 g chacune",
+    "250 g de poitrine de porc fumée",
+    "400 à 500 g de pommes de terre",
+    "Moutarde"
    ]
   }
  ]
